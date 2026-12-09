@@ -5,13 +5,13 @@ void main(string arg) {
 		abort("No instances of " +it);
 	}
 
-	item offhand = equipped_item($slot[offhand]);
+	item offhand = equipped_item($slot[off-hand]);
 	cli_execute("/e o familiar scrapbook");
 	if (it.spleen > 0) {
 		chew(it);
 	} else if (it.fullness > 0) {
 		eat(it);
-	} else if (it.inebrity > 0) {
+	} else if (it.inebriety > 0) {
 		drink(it);
 	}
 	print("Consumed item successfully");
